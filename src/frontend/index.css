@@ -22,7 +22,7 @@
   :root {
     --radius: 0.75rem;
 
-    --background: #2a9b72;
+    --background: 0.98 0.004 95;
     --foreground: 0.18 0.012 255;
 
     --card: 0.995 0.002 90;
