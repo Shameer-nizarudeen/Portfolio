@@ -1,0 +1,47 @@
+type Tool = 
+ record {
+   category: text;
+   name: text;
+ };
+type Time = int;
+type Skill = 
+ record {
+   name: text;
+   proficiency: nat8;
+ };
+type PersonalInfo = 
+ record {
+   bio: text;
+   email: text;
+   linkedIn: text;
+   location: text;
+   name: text;
+   phone: text;
+   title: text;
+ };
+type Experience = 
+ record {
+   company: text;
+   endDate: text;
+   position: text;
+   responsibilities: vec text;
+   startDate: text;
+ };
+type CaseStudy = 
+ record {
+   description: text;
+   result: text;
+   technologies: vec text;
+   title: text;
+ };
+service : {
+  getCaseStudies: () -> (vec CaseStudy) query;
+  getExperiences: () -> (vec Experience) query;
+  getLastUpdateTime: () -> (Time) query;
+  getPersonalInfo: () -> (PersonalInfo) query;
+  getSkills: () -> (vec Skill) query;
+  getTools: () -> (vec Tool) query;
+  initialize: (newPersonalInfo: PersonalInfo, newSkills: vec Skill, newTools:
+   vec Tool, newCaseStudies: vec CaseStudy, newExperiences:
+   vec Experience) -> ();
+}
